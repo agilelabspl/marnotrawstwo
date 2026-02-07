@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skuteczna Eliminacja Marnotrawstwa w Projektach IT | AgileLabs</title>
+    <meta name="description" content="60-minutowy warsztat wideo, który pokaże Twojemu zespołowi gdzie ucieka czas, energia i pieniądze. Gotowy scenariusz, 2 szablony Miro, baza 100+ przykładów.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://agilelabs.pl/marnotrawstwo">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Za dużo robicie, za mało kończycie? | AgileLabs">
+    <meta property="og:description" content="60-minutowy warsztat wideo + gotowe narzędzia do eliminacji marnotrawstwa w projektach IT.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://agilelabs.pl/marnotrawstwo">
+
+    <style>
+        /* ===== RESET & BASE ===== */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        html { font-size: 18px; scroll-behavior: smooth; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.7;
+            color: #1a1a1a;
+            background: #fff;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ===== LAYOUT ===== */
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        section {
+            padding: 4rem 0;
+        }
+
+        section + section {
+            border-top: 1px solid #f0f0f0;
+        }
+
+        /* ===== TYPOGRAPHY ===== */
+        h1 {
+            font-size: 2.4rem;
+            font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+            margin-bottom: 1.2rem;
+            color: #0d0d0d;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1.2rem;
+            color: #0d0d0d;
+        }
+
+        h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 0.6rem;
+            color: #0d0d0d;
+        }
+
+        p {
+            margin-bottom: 1.1rem;
+            color: #333;
+        }
+
+        strong { color: #0d0d0d; }
+
+        /* ===== HERO ===== */
+        .hero {
+            padding: 5rem 0 4rem;
+            border-top: none;
+        }
+
+
+        .hero .subtitle {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+
+        .hero .micro {
+            font-size: 0.85rem;
+            color: #888;
+            margin-top: 0.8rem;
+        }
+
+        /* ===== BUTTONS ===== */
+        .btn {
+            display: inline-block;
+            background: #2563eb;
+            color: #fff;
+            padding: 0.9rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 1.05rem;
+            font-weight: 700;
+            transition: background 0.2s, transform 0.1s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-1px);
+        }
+
+        .btn-lg {
+            padding: 1.1rem 2.5rem;
+            font-size: 1.15rem;
+        }
+
+        /* ===== PROBLEM STORY ===== */
+        .story {
+            background: #fafafa;
+            border-left: 4px solid #e0e0e0;
+            padding: 1.5rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+            font-style: italic;
+            color: #444;
+            line-height: 1.8;
+        }
+
+        .highlight-text {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: #0d0d0d;
+            margin: 1.5rem 0;
+        }
+
+        /* ===== STATS ===== */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .stat {
+            text-align: center;
+            padding: 1.5rem 1rem;
+            background: #f8f9fa;
+            border-radius: 12px;
+        }
+
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #0d0d0d;
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: #666;
+            line-height: 1.4;
+        }
+
+        .stat-source {
+            font-size: 0.7rem;
+            color: #999;
+            display: block;
+            margin-top: 0.4rem;
+        }
+
+        /* ===== NUMBERED LIST ===== */
+        .step-list {
+            list-style: none;
+            margin: 1.5rem 0;
+        }
+
+        .step-list li {
+            position: relative;
+            padding: 0.8rem 0 0.8rem 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .step-list li::before {
+            content: attr(data-num);
+            position: absolute;
+            left: 0;
+            top: 0.8rem;
+            width: 1.8rem;
+            height: 1.8rem;
+            background: #0d0d0d;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.8rem;
+        }
+
+        /* ===== BEFORE/AFTER ===== */
+        .comparison {
+            margin: 2rem 0;
+        }
+
+        .comparison-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 0.8rem;
+            align-items: start;
+        }
+
+        .comparison-before,
+        .comparison-after {
+            padding: 1rem 1.2rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .comparison-before {
+            background: #fff5f5;
+            border-left: 3px solid #e53e3e;
+            color: #555;
+        }
+
+        .comparison-after {
+            background: #f0fff4;
+            border-left: 3px solid #38a169;
+            color: #333;
+        }
+
+        .comparison-header {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .comparison-header span {
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #888;
+        }
+
+        /* ===== DELIVERABLES ===== */
+        .deliverable {
+            padding: 1.2rem 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .deliverable:last-child { border-bottom: none; }
+
+        .deliverable h3 {
+            margin-bottom: 0.3rem;
+        }
+
+        .deliverable p {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 0;
+        }
+
+        /* ===== FOR WHO ===== */
+        .check-list {
+            list-style: none;
+            margin: 1rem 0 1.5rem;
+        }
+
+        .check-list li {
+            padding: 0.5rem 0 0.5rem 2rem;
+            position: relative;
+            color: #333;
+        }
+
+        .check-list li::before {
+            position: absolute;
+            left: 0;
+            font-size: 1.1rem;
+        }
+
+        .check-list.yes li::before { content: "✓"; color: #38a169; font-weight: 700; }
+        .check-list.no li::before { content: "✕"; color: #e53e3e; font-weight: 700; }
+
+        /* ===== TESTIMONIALS ===== */
+        .testimonial {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1.2rem;
+            display: flex;
+            gap: 1.2rem;
+            align-items: flex-start;
+        }
+
+        .testimonial-photo {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .testimonial blockquote {
+            font-style: italic;
+            color: #444;
+            margin-bottom: 1rem;
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+        .testimonial-author {
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: #0d0d0d;
+        }
+
+        .testimonial-role {
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        /* ===== COURSE PREVIEW ===== */
+        .course-preview {
+            width: 100%;
+            border-radius: 12px;
+            margin: 2rem 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        /* ===== GUARANTEE BADGE ===== */
+        .guarantee-badge {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 1.2rem;
+        }
+
+        .guarantee-badge img {
+            width: 64px;
+            height: auto;
+            flex-shrink: 0;
+        }
+
+        /* ===== PRICING BOX ===== */
+        .pricing-box {
+            background: #f8f9fa;
+            border: 2px solid #0d0d0d;
+            border-radius: 16px;
+            padding: 2.5rem;
+            text-align: center;
+            margin: 2rem 0;
+        }
+
+        .pricing-box h3 {
+            font-size: 1.2rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .pricing-includes {
+            list-style: none;
+            text-align: left;
+            margin: 1.5rem 0;
+            max-width: 480px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .pricing-includes li {
+            padding: 0.4rem 0 0.4rem 1.8rem;
+            position: relative;
+            font-size: 0.9rem;
+            color: #444;
+        }
+
+        .pricing-includes li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #38a169;
+            font-weight: 700;
+        }
+
+        .price-tag {
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: #0d0d0d;
+            margin: 1rem 0 0.3rem;
+        }
+
+        .price-tag span {
+            font-size: 1rem;
+            font-weight: 400;
+            color: #888;
+        }
+
+        .price-context {
+            font-size: 0.85rem;
+            color: #888;
+            margin-bottom: 1.5rem;
+        }
+
+        .guarantee-note {
+            font-size: 0.85rem;
+            color: #666;
+            margin-top: 1rem;
+        }
+
+        /* ===== FAQ ===== */
+        .faq-item {
+            padding: 1.2rem 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .faq-item:last-child { border-bottom: none; }
+
+        .faq-q {
+            font-weight: 700;
+            color: #0d0d0d;
+            margin-bottom: 0.4rem;
+        }
+
+        .faq-a {
+            color: #555;
+            font-size: 0.95rem;
+            margin-bottom: 0;
+        }
+
+        /* ===== AUTHOR ===== */
+        .author-box {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+        }
+
+        .author-photo {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+            background: #e0e0e0;
+        }
+
+        /* ===== FINAL CTA ===== */
+        .final-cta {
+            text-align: center;
+            padding: 4rem 0;
+            background: #f8f9fa;
+        }
+
+        .final-cta h2 {
+            margin-bottom: 1rem;
+        }
+
+        .final-cta p {
+            max-width: 560px;
+            margin: 0 auto 2rem;
+            color: #555;
+        }
+
+        .final-cta .micro {
+            font-size: 0.85rem;
+            color: #888;
+            margin-top: 1rem;
+        }
+
+        /* ===== ROI MATH ===== */
+        .roi-math {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            font-size: 0.95rem;
+        }
+
+        .roi-math strong {
+            color: #0d0d0d;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 640px) {
+            html { font-size: 16px; }
+
+            h1 { font-size: 1.9rem; }
+            h2 { font-size: 1.35rem; }
+
+            .hero { padding: 3rem 0 2.5rem; }
+            section { padding: 2.5rem 0; }
+
+            .stats {
+                grid-template-columns: 1fr;
+                gap: 0.8rem;
+            }
+
+            .comparison-row {
+                grid-template-columns: 1fr;
+                gap: 0.5rem;
+            }
+
+            .comparison-header { display: none; }
+
+            .comparison-before::before {
+                content: "PRZED: ";
+                font-weight: 700;
+                font-size: 0.75rem;
+                text-transform: uppercase;
+                color: #e53e3e;
+            }
+
+            .comparison-after::before {
+                content: "PO: ";
+                font-weight: 700;
+                font-size: 0.75rem;
+                text-transform: uppercase;
+                color: #38a169;
+            }
+
+            .author-box {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .testimonial {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .pricing-box { padding: 1.5rem; }
+
+            .price-tag { font-size: 2.2rem; }
+
+            .btn-lg {
+                padding: 1rem 1.8rem;
+                font-size: 1rem;
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <div class="container">
+        <h1>Za dużo robicie,<br>za mało kończycie?</h1>
+        <p class="subtitle">60-minutowy warsztat wideo, który pokaże Twojemu zespołowi gdzie ucieka czas, energia i pieniądze.</p>
+        <ul class="check-list yes" style="margin-bottom: 2rem;">
+            <li>Gotowy scenariusz + 2 szablony Miro. Włączasz i prowadzisz</li>
+            <li>Baza 100+ przykładów marnotrawstwa z prawdziwych projektów IT</li>
+            <li>Zespół SAM odkrywa problemy i SAM proponuje zmiany</li>
+        </ul>
+        <a href="https://kursmetryk.elms.pl/s/warsztat-warsztat-skuteczna-eliminacja-marnotrawstwa-w-projektach-it.html" class="btn btn-lg">Kupuję warsztat za 197 zł</a>
+        <p class="micro">Natychmiastowy dostęp po zakupie. 30-dniowa gwarancja zwrotu.</p>
+    </div>
+</section>
+
+<!-- ===== PROBLEM ===== -->
+<section>
+    <div class="container">
+        <h2>Znasz to?</h2>
+
+        <div class="story">
+            Poniedziałek. Otwierasz Jirę. 47 tasków w toku, 12 zablokowanych, 3 nowe wrzutki "na&nbsp;wczoraj".<br><br>
+            Zespół jest zmęczony. Nie dlatego, że mało pracuje. Dlatego, że pracuje nad rzeczami, które nic nie wnoszą.<br><br>
+            Spotkanie za spotkaniem. Statusy, które nikt nie czyta. Taski, które krążą między kolumnami jak pinball. I&nbsp;Ty pośrodku tego wszystkiego.
+        </div>
+
+        <p class="highlight-text">Wiesz co jest najgorsze?</p>
+
+        <p>Że <strong>30-60% pracy Twojego zespołu to marnotrawstwo</strong>. Nie dlatego, że ludzie są leniwi. Dlatego, że system jest tak ustawiony, że generuje straty na każdym kroku.</p>
+
+        <p>I nikt tego nie widzi. Bo wszyscy są zbyt zajęci gaszeniem pożarów.</p>
+
+        <p>Próbowałeś retro? Rozmów 1:1? Może nawet konsultanta? Problem w tym, że <strong>bez konkretnych danych zespół nie wie CO dokładnie go spowalnia</strong>. A każdy kolejny miesiąc bez zmian to kolejne setki godzin wyrzucone w błoto.</p>
+    </div>
+</section>
+
+<!-- ===== STATS ===== -->
+<section>
+    <div class="container">
+        <h2>To nie jest tylko Twój problem</h2>
+
+        <div class="stats">
+            <div class="stat">
+                <span class="stat-number">42%</span>
+                <span class="stat-label">czasu developera idzie na maintenance i naprawianie złego kodu</span>
+                <span class="stat-source">Stripe, The Developer Coefficient (2018)</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">58%</span>
+                <span class="stat-label">dnia pracy to „praca o pracy" zamiast pracy merytorycznej</span>
+                <span class="stat-source">Asana, Anatomy of Work (2023)</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">$2.41 bln</span>
+                <span class="stat-label">rocznie kosztuje zła jakość oprogramowania w samych USA</span>
+                <span class="stat-source">CISQ, Cost of Poor Software Quality (2022)</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SOLUTION ===== -->
+<section>
+    <div class="container">
+        <h2>Co jeśli pokażesz zespołowi, gdzie dokładnie ucieka energia?</h2>
+
+        <p>Nie chodzi o to, żeby pracować więcej. Chodzi o to, żeby <strong>przestać robić rzeczy, które nic nie wnoszą</strong>.</p>
+
+        <p><strong>„Skuteczna Eliminacja Marnotrawstwa"</strong> to 60-minutowy warsztat wideo, który daje Ci:</p>
+
+        <ol class="step-list">
+            <li data-num="1"><strong>Gotowy scenariusz.</strong> Włączasz, prowadzisz z zespołem, odkrywacie razem co Was spowalnia</li>
+            <li data-num="2"><strong>Baza 100+ przykładów marnotrawstwa</strong> z prawdziwych projektów IT. Nie musisz wymyślać od zera</li>
+            <li data-num="3"><strong>2 szablony Miro.</strong> Gotowe plansze w dwóch wersjach wizualnych (klasyczna + Ghostbusters style), działasz od razu (zdalnie lub na miejscu)</li>
+            <li data-num="4"><strong>Framework 4 kroków.</strong> Identyfikacja → priorytetyzacja → plan → wdrożenie</li>
+        </ol>
+
+        <p>Najważniejsze: <strong>zespół SAM odkrywa problemy</strong>. Nie Ty im mówisz "robicie źle". Oni sami widzą, gdzie ucieka czas.</p>
+
+        <p>To zmienia wszystko. Ludzie nie opierają się zmianom, które sami zaproponowali.</p>
+    </div>
+</section>
+
+<!-- ===== BEFORE / AFTER ===== -->
+<section>
+    <div class="container">
+        <h2>Co się zmienia po warsztacie?</h2>
+
+        <div class="comparison">
+            <div class="comparison-header">
+                <span>Przed</span>
+                <span>Po</span>
+            </div>
+            <div class="comparison-row">
+                <div class="comparison-before">"Wszyscy jesteśmy zajęci, ale nic się nie kończy"</div>
+                <div class="comparison-after">Zespół widzi co go spowalnia i sam decyduje co wyciąć</div>
+            </div>
+            <div class="comparison-row">
+                <div class="comparison-before">"Nie wiem od czego zacząć z usprawnieniami"</div>
+                <div class="comparison-after">Masz listę Top 5 strat i plan ich eliminacji</div>
+            </div>
+            <div class="comparison-row">
+                <div class="comparison-before">"Zespół się opiera zmianom"</div>
+                <div class="comparison-after">Zespół sam odkrył problemy i sam chce je naprawić</div>
+            </div>
+            <div class="comparison-row">
+                <div class="comparison-before">"Spotkania o spotkaniach"</div>
+                <div class="comparison-after">Wiesz, które spotkania wyciąć (i masz argument z danych)</div>
+            </div>
+            <div class="comparison-row">
+                <div class="comparison-before">"Ciągłe gaszenie pożarów"</div>
+                <div class="comparison-after">Widzisz wzorce i reagujesz zanim problem urośnie</div>
+            </div>
+        </div>
+
+        <p style="margin-top: 1.5rem;"><strong>Wyobraź sobie następny poniedziałek.</strong> Zamiast 47 tasków w toku, zespół wie które wyciąć. Zamiast kolejnego retro bez efektu, macie listę 5 konkretnych strat i plan działania.</p>
+    </div>
+</section>
+
+<!-- ===== DELIVERABLES ===== -->
+<section>
+    <div class="container">
+        <h2>Co jest w pakiecie?</h2>
+
+        <div class="deliverable">
+            <h3>📹 Scenariusz warsztatu (wideo, 60 min)</h3>
+            <p>Krok po kroku: jak poprowadzić warsztat z zespołem. Włączasz i idziesz za instrukcją.</p>
+        </div>
+
+        <div class="deliverable">
+            <h3>🎨 2 szablony warsztatu w Miro</h3>
+            <p>Gotowe plansze w dwóch wersjach: klasycznej i w stylu Ghostbusters. Kopiujesz do swojego Miro i zaczynasz. Działa zdalnie i stacjonarnie.</p>
+        </div>
+
+        <div class="deliverable">
+            <h3>📊 Baza danych marnotrawstwa (100+ przykładów)</h3>
+            <p>Z prawdziwych projektów IT. Każdy przykład z opisem i metodą redukcji. Zespół nie musi wymyślać, wybiera z listy.</p>
+        </div>
+
+        <div class="deliverable">
+            <h3>✅ Checklisty i materiały pomocnicze</h3>
+            <p>Schematy, roadmapy, szablony. Żebyś nie pominął niczego ważnego.</p>
+        </div>
+
+        <div class="deliverable">
+            <h3>📚 Framework 4 kroków</h3>
+            <p>Identyfikuj → priorytetyzuj → planuj → wdrażaj. Nie musisz tego budować sam.</p>
+        </div>
+
+        <div class="deliverable">
+            <h3>🎁 Dożywotnie aktualizacje</h3>
+            <p>Nowe materiały i przykłady dodaję bezpłatnie.</p>
+        </div>
+
+        <h3 style="margin-top: 2rem;">Extra bonusy (w cenie warsztatu)</h3>
+
+        <div class="deliverable">
+            <h3>🧠 Mind mapa: 45 absurdalnych zwyczajów Toyoty</h3>
+            <p>Wizualna mapa koncepcji, które zrewolucjonizowały produkcję i działają tak samo w IT. Inspiracja do rozmowy z zespołem.</p>
+        </div>
+
+        <div class="deliverable">
+            <h3>📖 Moje notatki z lektury książki</h3>
+            <p>Skondensowane wnioski i cytaty z „45 absurdalnych zwyczajów Toyoty". Nie musisz czytać całej książki. Dostajesz esencję tego, co działa.</p>
+        </div>
+
+        <div class="deliverable">
+            <h3>📋 Self-assessment + rekomendacje „co robić"</h3>
+            <p>Gotowy arkusz do samodzielnej oceny. Zespół wypełnia, dostaje konkretne rekomendacje działań. Możesz użyć przed lub po warsztacie.</p>
+        </div>
+
+        <div class="video-wrapper" style="position:relative; margin:2rem 0; cursor:pointer;" onclick="var v=this.querySelector('video');var o=this.querySelector('.video-overlay');v.controls=true;o.style.display='none';v.play();">
+            <video preload="metadata" class="course-preview" style="margin:0;" poster="img/wkursie.webp">
+                <source src="img/marnotrawstwo.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay" style="position:absolute;top:0;left:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(0,0,0,0.45);border-radius:12px;">
+                <div style="width:72px;height:72px;background:rgba(255,255,255,0.95);border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:0.8rem;">
+                    <div style="width:0;height:0;border-top:16px solid transparent;border-bottom:16px solid transparent;border-left:26px solid #0d0d0d;margin-left:4px;"></div>
+                </div>
+                <span style="color:#fff;font-size:1.1rem;font-weight:700;">Zobacz, co jest w środku</span>
+                <span style="color:rgba(255,255,255,0.7);font-size:0.85rem;margin-top:0.3rem;">30 sekund podglądu warsztatu</span>
+            </div>
+        </div>
+
+        <p style="text-align:center; margin-top: 1.5rem;">
+            <a href="https://kursmetryk.elms.pl/s/warsztat-warsztat-skuteczna-eliminacja-marnotrawstwa-w-projektach-it.html" class="btn">Chcę to mieć za 197 zł</a>
+        </p>
+    </div>
+</section>
+
+<!-- ===== FOR WHO ===== -->
+<section>
+    <div class="container">
+        <h2>Czy to jest dla Ciebie?</h2>
+
+        <h3>Tak, jeśli:</h3>
+        <ul class="check-list yes">
+            <li>Prowadzisz zespół (lub kilka) i czujesz, że praca się "zapycha"</li>
+            <li>Chcesz dać zespołowi konkretne narzędzie do rozmowy o tym, co ich spowalnia</li>
+            <li>Szukasz gotowego scenariusza, bo nie masz czasu budować warsztatu od zera</li>
+            <li>Widzisz, że Twój zespół jest zmęczony, ale nie wie czym dokładnie</li>
+        </ul>
+
+        <h3>Nie kupuj, jeśli:</h3>
+        <ul class="check-list no">
+            <li>Szukasz magicznej pigułki, która naprawi wszystko po jednym spotkaniu</li>
+            <li>Nie chcesz angażować zespołu w proces (to warsztat zespołowy, nie prezentacja)</li>
+            <li>Twój problem to brak ludzi, nie brak procesu</li>
+        </ul>
+    </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section>
+    <div class="container">
+        <h2>Co mówią ludzie, którzy to zrobili</h2>
+        <p style="color:#888; font-size:0.9rem; margin-bottom:1.5rem;">Kilkanaście zespołów już przeprowadziło ten warsztat</p>
+
+        <div class="testimonial">
+            <img src="img/tomasz.webp" alt="Tomasz Tawkin" class="testimonial-photo">
+            <div>
+                <blockquote>"Zastosowałem z zespołem wiedzę z warsztatu Pawła. Udało nam się rozpoznać obszary, w&nbsp;których traciliśmy czas i energię na działania niewnoszące wartości. Mamy dziś bardziej świadome podejście do eliminowania marnotrawstwa."</blockquote>
+                <div class="testimonial-author">Tomasz Tawkin</div>
+                <div class="testimonial-role">Scrum Master</div>
+            </div>
+        </div>
+
+        <div class="testimonial">
+            <img src="img/ela.webp" alt="Elżbieta Moroz" class="testimonial-photo">
+            <div>
+                <blockquote>"Formuła, która nie dość, że daje warsztatowy szablon, to jeszcze kilka gotowych formatek za&nbsp;pomocą których zrozumiesz, że to nie tylko u Ciebie tak jest (ufff!) i jednocześnie metodycznie podejdziesz do waste'ów w Twojej organizacji. Szczerze polecam."</blockquote>
+                <div class="testimonial-author">Elżbieta Moroz</div>
+                <div class="testimonial-role">Agile Project Manager</div>
+            </div>
+        </div>
+
+        <div class="testimonial">
+            <img src="img/lidia.jpg" alt="Lidia Witkowska" class="testimonial-photo">
+            <div>
+                <blockquote>"Po tym jak każdy uzupełnił tablice, omawialiśmy je skupiając się na »czerwonych« obszarach. Fajnie wyszło. Na koniec uzgodniliśmy, że za jakiś czas to powtórzymy."</blockquote>
+                <div class="testimonial-author">Lidia Witkowska</div>
+                <div class="testimonial-role">Scrum Master</div>
+            </div>
+        </div>
+
+        <p style="text-align:center; margin-top: 2rem;">
+            <a href="https://kursmetryk.elms.pl/s/warsztat-warsztat-skuteczna-eliminacja-marnotrawstwa-w-projektach-it.html" class="btn btn-lg">Kupuję warsztat za 197 zł</a>
+        </p>
+    </div>
+</section>
+
+<!-- ===== PRICING ===== -->
+<section>
+    <div class="container">
+        <h2>197 zł. Mniej niż godzina pracy jednej osoby w Twoim zespole.</h2>
+
+        <div class="roi-math">
+            Konsultant warsztatowy: <strong>5 000–15 000 zł</strong> za dzień. Książka o Lean: czytasz miesiąc, zespół nie czyta wcale. Kolejne retro bez przygotowania: te same wnioski co ostatnio.<br><br>
+            Za <strong>197 zł</strong> dostajesz gotowy scenariusz, narzędzia i bazę przykładów. Gdyby Twój 6-osobowy zespół odzyskał choćby 2 godziny tygodniowo (przy 150 zł/h to <strong>1 800 zł/tydzień</strong>), warsztat zwraca się w pierwszy tydzień.
+        </div>
+
+        <div class="pricing-box">
+            <h3>Skuteczna Eliminacja Marnotrawstwa w&nbsp;Projektach IT</h3>
+
+            <ul class="pricing-includes">
+                <li>Scenariusz warsztatu, wideo 60 min</li>
+                <li>2 szablony Miro (klasyczny + Ghostbusters)</li>
+                <li>Baza 100+ przykładów marnotrawstwa z IT</li>
+                <li>Checklisty i materiały pomocnicze</li>
+                <li>Framework 4 kroków</li>
+                <li>Mind mapa: 45 zwyczajów Toyoty</li>
+                <li>Notatki z lektury książki</li>
+                <li>Self-assessment + rekomendacje</li>
+                <li>Dożywotnie aktualizacje</li>
+            </ul>
+
+            <div class="price-tag">197 zł <span>brutto</span></div>
+            <p class="price-context">Jednorazowa płatność. Dożywotni dostęp.</p>
+
+            <a href="https://kursmetryk.elms.pl/s/warsztat-warsztat-skuteczna-eliminacja-marnotrawstwa-w-projektach-it.html" class="btn btn-lg">Kupuję warsztat</a>
+
+            <div class="guarantee-badge">
+                <img src="img/gwarancja.webp" alt="30 dni gwarancji zwrotu">
+                <p class="guarantee-note" style="margin:0;">30 dni gwarancji satysfakcji. Nie pasuje? Piszesz maila, zwracam 100%&nbsp;bez pytań.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== OBJECTIONS ===== -->
+<section>
+    <div class="container">
+        <h2>Masz wątpliwości? To normalne.</h2>
+
+        <div class="faq-item">
+            <p class="faq-q">"Nie mamy czasu na warsztaty"</p>
+            <p class="faq-a">Warsztat trwa 60 minut. Scenariusz wideo prowadzi krok po kroku. Szablon Miro jest gotowy, włączasz i działasz. Zero przygotowania z Twojej strony. Pytanie: ile godzin Twój zespół straci w tym tygodniu na rzeczy, które nic nie wnoszą?</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-q">"Zespół się opiera zmianom"</p>
+            <p class="faq-a">Właśnie dlatego ten format działa. Zespół SAM odkrywa problemy. Nie Ty im mówisz co jest źle. Oni sami to widzą. A zmianę, którą sami zaproponowali, wdrażają chętniej.</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-q">"Działamy zdalnie"</p>
+            <p class="faq-a">Szablon Miro jest stworzony właśnie do pracy zdalnej. Większość moich klientów pracuje hybrydowo.</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-q">"Nie wiem, od czego zacząć"</p>
+            <p class="faq-a">Od bazy 100+ przykładów marnotrawstwa. Otwierasz, przeglądasz z&nbsp;zespołem, zaznaczacie co pasuje. Gotowe.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== AUTHOR ===== -->
+<section>
+    <div class="container">
+        <h2>Kim jestem?</h2>
+
+        <div class="author-box">
+            <img src="img/pawel.png" alt="Paweł Lewiński" class="author-photo">
+            <div>
+                <p><strong>Paweł Lewiński</strong>, akredytowany trener Kanban University, Scrum Master i Agile Coach.</p>
+                <p>Prowadzę warsztaty i szkolenia z Kanban i metryk przepływu od 10+ lat. Pracowałem z dziesiątkami zespołów IT w różnych organizacjach. Ten warsztat o marnotrawstwie powstał z moich doświadczeń. Widziałem setki sytuacji, w których zespoły traciły czas na rzeczy, które dało się wyeliminować w jeden dzień.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="final-cta">
+    <div class="container">
+        <h2>Przestań gasić pożary.<br>Zacznij je eliminować u źródła.</h2>
+        <p>Za 197 zł dostajesz gotowe narzędzia, żeby w 60 minut pokazać zespołowi, gdzie ucieka czas. Każdy tydzień bez tego warsztatu to kolejne godziny wyrzucone na rzeczy, które nic nie wnoszą.</p>
+        <a href="https://kursmetryk.elms.pl/s/warsztat-warsztat-skuteczna-eliminacja-marnotrawstwa-w-projektach-it.html" class="btn btn-lg">Kupuję warsztat i zaczynam dziś</a>
+        <p class="micro">Natychmiastowy dostęp po zakupie. 30-dniowa gwarancja zwrotu.</p>
+    </div>
+</section>
+
+<!-- ===== FAQ TECHNICAL ===== -->
+<section>
+    <div class="container">
+        <h2>FAQ</h2>
+
+        <div class="faq-item">
+            <p class="faq-q">Czy dostanę fakturę VAT?</p>
+            <p class="faq-a">Tak. Zaznacz opcję podczas składania zamówienia i wpisz NIP.</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-q">Czy może zapłacić moja firma?</p>
+            <p class="faq-a">Tak. Wpisz dane firmy w zamówieniu. Jeśli potrzebujesz faktury pro-forma, napisz na <a href="mailto:pawel@agilelabs.pl">pawel@agilelabs.pl</a>.</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-q">Kiedy dostaję dostęp?</p>
+            <p class="faq-a">Od razu po zakupie. Login do platformy przychodzi mailem.</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-q">Co jeśli nie jestem zadowolony?</p>
+            <p class="faq-a">Masz 30 dni na zwrot. Piszesz na <a href="mailto:pawel@agilelabs.pl">pawel@agilelabs.pl</a>, zwracam 100% bez pytań.</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-q">W jakiej formie jest warsztat?</p>
+            <p class="faq-a">Lekcje wideo online na platformie kursowej. Oglądasz w dowolnym czasie, dożywotni dostęp.</p>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
